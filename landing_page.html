@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+</head>
+<body>
+    <!--cabeçalho da página -->
+    <header>
+        <h1>Meu Primeiro Site - IFPI</h1>
+
+        <!--menus de navegação -->
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mim">Sobre mim</a>
+            <a href="#formulario">Formulário</a>
+            <a href="https://www.ifpi.edu.br/" target="_blank ">Link IFPI</a>
+        </nav>
+    </header>
+
+    <!--conteudo da pagina -->
+    <main>
+        
+        <section id="inicio">
+            <br>
+            <img src="assets/images.jpeg" width="500" alt="imagem que retrata um codigo html">
+        </section>
+
+        <section id="sobre-mim">
+            <h2>Sobre mim: </h2>
+        
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus dolore qui laboriosam inventore nobis, vitae id doloribus porro molestiae quisquam eos ea molestias dolores culpa rerum sunt adipisci quam quas!
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Et velit, quisquam culpa molestiae itaque minima adipisci facere fugiat architecto corrupti harum tenetur earum sapiente ex ducimus ab impedit voluptates illum!
+            </p>
+        </section>
+
+        <section id="formulario">
+            <h2>Contato</h2>
+            <form action="enviar.html" method="POST">
+
+                <label for="email">Email:</label>
+                <br>
+                <input type="email" placeholder="Digite o email" required>
+                <br>
+                
+                <label for="nome">Nome:</label><br>
+                <input type="nome" name="nome" id="nome" placeholder="Nome">
+                <br>
+                <br>
+                <label for="sexo">Escolha o motivo do contato:</label>
+                <br>
+                <select name="selecao" id="selecao" autofocus>
+                    <option value="duvida">Duvidas</option>
+                    <option value="segestao">Sugestões</option>
+                    <option value="suporte">Suporte</option>
+                </select>
+                <br>
+                <label for="assunto">Assunto:</label>
+                <br>
+                <textarea name="assunto" id="assunto" rows="5" placeholder="Digite o motivo do contato..."></textarea>
+                <br>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!--rodapé da pagina--> 
+    <footer>
+        <p>IFPI 2026 - Curso de Front-End</p>
+    </footer>
+
+</body>
+</html>

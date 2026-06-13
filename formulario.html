@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulário</h1>
+    <form action="enviar.html" method="POST">
+
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" placeholder="Digite o email" required>
+        <br>
+        
+        <label for="nome">Nome:</label><br>
+        <input type="nome" name="nome" id="nome" placeholder="Nome">
+        <br>
+        <br>
+        <label for="sexo">Escolha o motivo do contato:</label>
+        <br>
+        <select name="selecao" id="selecao" autofocus>
+            <option value="duvida">Duvidas</option>
+            <option value="segestao">Sugestões</option>
+            <option value="suporte">Suporte</option>
+        </select>
+        <br>
+        <label for="assunto">Assunto:</label>
+        <br>
+        <textarea name="assunto" id="assunto" rows="5" placeholder="Digite o motivo do contato..."></textarea>
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
